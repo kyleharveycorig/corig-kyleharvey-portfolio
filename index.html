@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal portfolio website showcasing student projects, skills, and education.">
+
+    <meta name="author" content="">
+
+    <title>Personal Portfolio</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Accessibility: Skip navigation -->
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <!-- Header -->
+    <header id="header">
+
+        <!-- Dynamically generated identity -->
+        <a href="#home" id="site-logo" aria-label="Go to homepage">
+        </a>
+
+        <!-- Navigation -->
+        <nav id="main-navigation" aria-label="Main navigation">
+
+            <button
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navigation-links"
+            >
+                <span aria-hidden="true">☰</span>
+            </button>
+
+            <ul id="navigation-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+        <!-- Theme toggle -->
+        <button
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle dark and light theme"
+        >
+            <span aria-hidden="true">☾</span>
+        </button>
+
+    </header>
+
+    <!-- Loading state -->
+    <section id="loading-state" aria-live="polite">
+        <p>Loading portfolio...</p>
+    </section>
+
+    <!-- Error state -->
+    <section id="error-state" role="alert" hidden>
+        <h2>Unable to Load Portfolio</h2>
+        <p id="error-message">
+            Something went wrong while loading the portfolio.
+        </p>
+        <button id="retry-button" type="button">
+            Try Again
+        </button>
+    </section>
+
+    <!-- Main content -->
+    <main id="main-content" hidden>
+
+        <!-- Hero / Home -->
+        <section id="home" aria-labelledby="hero-title">
+
+            <article id="hero-content">
+
+                <p id="hero-intro"></p>
+
+                <h1 id="hero-title"></h1>
+
+                <p id="hero-tagline"></p>
+
+                <a id="hero-cta" href="#projects"></a>
+
+            </article>
+
+            <figure id="hero-image-container">
+                <img
+                    id="profile-image"
+                    src="images/profile.jpg"
+                    alt=""
+                >
+                <figcaption id="profile-caption"></figcaption>
+            </figure>
+
+        </section>
+
+        <!-- About -->
+        <section id="about" aria-labelledby="about-heading">
+
+            <h2 id="about-heading">About Me</h2>
+
+            <article id="about-content">
+                <p id="about-introduction"></p>
+
+                <p id="about-background"></p>
+
+                <h3>My Interests</h3>
+                <ul id="interests-list"></ul>
+
+                <h3>My Goals</h3>
+                <p id="about-goals"></p>
+            </article>
+
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" aria-labelledby="skills-heading">
+
+            <h2 id="skills-heading">My Skills</h2>
+
+            <section id="skills-container"
+                aria-label="Skill categories">
+            </section>
+
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" aria-labelledby="projects-heading">
+
+            <h2 id="projects-heading">My Projects</h2>
+
+            <!-- Project search -->
+            <label for="project-search">
+                Search Projects
+            </label>
+
+            <input
+                type="search"
+                id="project-search"
+                placeholder="Search projects..."
+            >
+
+            <!-- Project filters -->
+            <div id="project-filters"
+                aria-label="Filter projects by category">
+            </div>
+
+            <!-- Dynamically generated projects -->
+            <section id="projects-container"
+                aria-label="Project list">
+            </section>
+
+            <p id="no-projects-message" hidden>
+                No matching projects found.
+            </p>
+
+        </section>
+
+        <!-- Education -->
+        <section id="education" aria-labelledby="education-heading">
+
+            <h2 id="education-heading">Education</h2>
+
+            <section id="education-container"
+                aria-label="Education history">
+            </section>
+
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" aria-labelledby="contact-heading">
+
+            <h2 id="contact-heading">Get In Touch</h2>
+
+            <p id="contact-introduction"></p>
+
+            <a id="contact-email"></a>
+
+            <nav aria-label="Social media profiles">
+                <ul id="social-links-container"></ul>
+            </nav>
+
+        </section>
+
+    </main>
+
+    <!-- Back to top -->
+    <a
+        id="back-to-top"
+        href="#home"
+        aria-label="Back to top"
+        hidden
+    >
+        ↑
+    </a>
+
+    <!-- Footer -->
+    <footer id="footer">
+
+        <p id="footer-site-name"></p>
+
+        <p id="footer-copyright"></p>
+
+    </footer>
+
+</body>
+</html>
