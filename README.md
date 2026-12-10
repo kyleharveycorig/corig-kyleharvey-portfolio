@@ -71,7 +71,7 @@ https://github.com/kyleharveycorig/corig-kyleharvey-portfolio
 
 ## Live Website
 
-To be updated after successful GitHub Pages deployment.
+https://kyleharveycorig.github.io/corig-kyleharvey-portfolio/
 
 ## Purpose of the Project
 
