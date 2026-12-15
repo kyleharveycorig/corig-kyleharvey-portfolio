@@ -1,0 +1,120 @@
+
+{
+  "personalInfo": {
+    "fullName": "Kyle Harvey B. Corig",
+    "firstName": "Kyle Harvey",
+    "lastName": "Corig",
+    "section": "AIRBR1",
+    "role": "IT Student",
+    "tagline": "Hungry for success.",
+    "profileImage": "images/profile.jpg",
+    "cta": {
+      "text": "Explore My Projects",
+      "link": "#projects"
+    },
+    "about": {
+      "introduction": "I am Kyle Harvey B. Corig, a sophomore Bachelor of Science in Information Technology student at Caraga State University.",
+      "background": "As an IT student, I am developing my knowledge and practical skills in web technologies, networking, and programming.",
+      "interests": [
+        "Web Technology",
+        "Networking",
+        "Programming"
+      ],
+      "goals": "My goal is to become a successful developer and create useful applications that can make a positive impact. I also dream of creating an app that can help me achieve my Ferrari dream."
+    },
+    "contact": {
+      "email": "harveycorig123@gmail.com"
+    },
+    "footer": {
+      "siteName": "Kyle Harvey Corig | Personal Portfolio",
+      "copyright": "© 2026 Kyle Harvey B. Corig. All Rights Reserved."
+    }
+  },
+  "socialLinks": [
+    {
+      "platform": "Facebook",
+      "username": "Kyle Harvey Corig",
+      "url": "https://www.facebook.com/share/1D1XoKMqyB/"
+    },
+    {
+      "platform": "GitHub",
+      "username": "kyleharveycorig",
+      "url": "https://github.com/kyleharveycorig"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend Development",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Programming",
+      "items": [
+        "C Programming",
+        "Problem Solving",
+        "Debugging"
+      ]
+    },
+    {
+      "category": "Development Fundamentals",
+      "items": [
+        "Algorithmic Thinking",
+        "Code Tracing",
+        "Flowcharting"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "dates": "2026–Present",
+      "description": "Currently pursuing a Bachelor of Science in Information Technology, developing foundational knowledge in programming, networking, and web development."
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Calculator",
+      "description": "A student programming project designed to perform basic mathematical calculations and demonstrate programming fundamentals.",
+      "image": "images/project1.jpg",
+      "alt": "Calculator project preview",
+      "technologies": [
+        "C Programming"
+      ],
+      "category": "Programming",
+      "link": "https://kyleharveycorig.github.io/calculatorproject/"
+    },
+    {
+      "id": 2,
+      "title": "Student Grade Calculator",
+      "description": "A student project designed to calculate grades based on entered academic scores and demonstrate basic programming logic.",
+      "image": "images/project2.jpg",
+      "alt": "Student Grade Calculator project preview",
+      "technologies": [
+        "C Programming"
+      ],
+      "category": "Programming",
+      "link": ""
+    },
+     {
+      "id": 3,
+      "title": "Responsive Portfolio Website",
+      "description": "A personal portfolio website project that presents student information, skills, education, and projects through a responsive web interface.",
+      "image": "images/project3.jpg",
+      "alt": "Responsive Personal Portfolio Website preview",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "JSON"
+      ],
+      "category": "Web Development",
+      "link": "https://kyleharveycorig.github.io/corig-kyleharvey-portfolio/"
+    }
+  ]
+}
