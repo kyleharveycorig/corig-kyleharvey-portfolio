@@ -115,6 +115,20 @@
       ],
       "category": "Web Development",
       "link": "https://kyleharveycorig.github.io/corig-kyleharvey-portfolio/"
-    }
+    },
+    {
+    "id": 4,
+    "title": "My New Test Project",
+    "description": "A test project added to check if my portfolio automatically displays new projects using JSON.",
+    "image": "images/project3.jpg",
+    "alt": "My new test project preview",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "category": "Web Development",
+    "link": ""
+  }
   ]
 }
